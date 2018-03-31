@@ -7,6 +7,7 @@ various platforms and devices. This is especially crucial if you are looking for
 customers. In this system, there are two parts. Admin panel and customer panel.
 
 1. Restaurant Admin
+
 In admin portion, the admin can add food categories. According these categories
 admin can also add different food items. Items are described with picture, price,
 category, small description with food ingredients and taste. He can edit and update
@@ -17,6 +18,7 @@ takes step to reach orders to customers.Admin can generate report with excel she
 and pdf form by searching a fixed date, month, year or specific food item.
 
 2 Customer of restaurant
+
 Customer service is a big component of running a restaurant. When something goes
 wrong or an incorrect order comes out of the kitchen, customers quickly take out a
 smartphone and share the bad service with anyone that has an Internet connection.
@@ -36,11 +38,13 @@ payment he can pay by using his master card with paypal account. After fulfill
 payment, a successful message comes to admin and customer both.
 
 3  Cook of restaurant
+
 After payment , all order save to database and will showed to admin, cook and
 waiter panel. If admin take action to shift, Customer’s serving status will showed
 that food is in process. Cook get message to cook quickly.
 
 4 Waiter of restaurant
+
 After cooking if it is in restaurant delivery , then send message to waiter to serve
 on table. Waiter get message if it is in restaurant delivery. Otherwise, if it is in
 home delivery then he don’t get any message to serve.
