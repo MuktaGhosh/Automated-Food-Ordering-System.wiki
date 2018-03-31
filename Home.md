@@ -1,4 +1,5 @@
 Welcome to the Automated-Food-Ordering-System wiki!
+
  **Automated Food Ordering System**
 To make easy ordering food, I have developed this responsive website. I developed
 responsive website in order to make information, goods or services available on
